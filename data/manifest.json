@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-27T19:07:12.256Z",
+  "updated": "2026-11-28T17:41:24.406Z",
   "source": "mtgjson+scryfall",
   "mode": "incremental",
-  "selected": 7,
-  "sets": 7,
+  "selected": 5,
+  "sets": 5,
   "errors": 0,
   "activeReleaseDays": 120,
   "upcomingDays": 90,
@@ -14,9 +14,7 @@
     "mbc",
     "fra",
     "slz",
-    "hob",
-    "4bb",
-    "fbb"
+    "hob"
   ],
   "failed": []
 }
